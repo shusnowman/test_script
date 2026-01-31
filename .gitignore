@@ -1,0 +1,10 @@
+results.csv
+results.txt
+vsellm_verb_results.csv
+vsellm_verb_results.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
